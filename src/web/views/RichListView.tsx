@@ -90,7 +90,7 @@ export default function RichListView({ navigate }: { navigate: (to: string) => v
                         {item.address}
                       </a>
                       {tag && (
-                        <span style={tag.badgeStyle} title={tag.description}>
+                        <span style={{ ...tag.badgeStyle, marginLeft: 0 }} title={tag.description}>
                           {tag.badgeText}
                         </span>
                       )}

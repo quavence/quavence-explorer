@@ -134,12 +134,12 @@ export default function BlocksListView({ navigate }: { navigate: (to: string) =>
         <table className="dense-table">
           <thead>
             <tr>
-              <th style={{ width: '120px' }}>Height</th>
+              <th style={{ width: '84px' }}>Height</th>
               <th>Hash</th>
               <th>Time (UTC)</th>
-              <th style={{ width: '60px', textAlign: 'center' }}>TXs</th>
+              <th style={{ width: '48px', textAlign: 'center' }}>TXs</th>
               <th>Activity</th>
-              <th className="col-amount" style={{ textAlign: 'right', paddingRight: '1rem' }}>Reward / Volume</th>
+              <th className="col-amount" style={{ textAlign: 'right', paddingRight: '0.65rem' }}>Reward / Volume</th>
             </tr>
           </thead>
           <tbody>
@@ -161,7 +161,7 @@ export default function BlocksListView({ navigate }: { navigate: (to: string) =>
                 <td>
                   <BlockActivityBadges block={block} />
                 </td>
-                <td className="col-amount" style={{ textAlign: 'right', paddingRight: '1rem' }}>
+                <td className="col-amount" style={{ textAlign: 'right', paddingRight: '0.65rem' }}>
                   <BlockPrimaryAmount block={block} />
                 </td>
               </tr>

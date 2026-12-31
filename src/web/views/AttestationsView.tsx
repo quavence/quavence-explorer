@@ -206,13 +206,13 @@ export default function AttestationsView({ navigate }: { navigate: Navigate }) {
                     );
                   })()}
                 </td>
-                <td className="mono" style={{ color: '#a3b1bf', fontSize: '0.85rem' }} title={att.consensus_hash}>
+                <td className="mono" style={{ color: 'var(--text-muted)' }} title={att.consensus_hash}>
                   {shortenHash(att.consensus_hash || '')}
                 </td>
                 <td className="mono" style={{ textAlign: 'center' }}>
                   {att.worker_count || 1}
                 </td>
-                <td className="mono" style={{ color: '#4ade80', fontWeight: 600 }}>
+                <td className="mono" style={{ color: 'var(--text-secondary)', fontWeight: 500 }}>
                   {((att.agreement_ratio || 1) * 100).toFixed(0)}%
                 </td>
                 <td className="cell-mono-full">
